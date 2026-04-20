@@ -1,0 +1,51 @@
+.container {
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    background: rgba(255, 255, 255, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    height: auto;
+    min-height: 400px;
+    margin: 10px;
+    border-radius: 8px;
+}
+
+.summary {
+    min-height: 100px;
+}
+
+.core {
+    margin-left: 50px;
+    display: flex;
+    gap: 20px;
+}
+
+.showDesc {
+    height: auto;
+    margin-bottom: 10px;
+    width: 700px;
+}
+
+.showDesc .p {
+    font-weight: 400;
+    font-size: larger;
+}
+
+.title {
+    font-weight: 400;
+    margin-left: 50px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.RelatedInfo {
+    margin-bottom: 15px;
+
+}
+
+.RelatedInfo .p {
+    color: brown;
+}
+
+.link {
+    color: brown;
+}

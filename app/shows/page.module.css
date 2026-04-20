@@ -1,0 +1,40 @@
+.page {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    align-content: center;
+    align-items: center;
+}
+
+.paginator {
+    display: flex;
+    align-items: center;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    background: rgba(255, 255, 255, 0.377);
+    border: 1px solid rgba(255, 255, 255, 0.589);
+    border-radius: 8px;   
+}
+
+.paginator p {
+    margin-left: 10px;
+}
+
+.loading_container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 16px;
+}
+
+.loading_card {
+    width: 150px;
+    height: 275px;
+    background-color: #333333;
+    border-radius: 8px;
+}
+
+.link {
+    margin-left: 15px;
+}

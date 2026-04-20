@@ -1,0 +1,20 @@
+.container {
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+    display: flex;
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.7),
+    rgba(248, 247, 245, 0.7)
+  );
+
+  border: 1px solid var(--color-border);
+  box-shadow: 0 6px 30px rgba(0, 0, 0, 0.06);
+
+  border-radius: 12px;
+  padding: 16px;
+
+  overflow: auto;
+flex-direction: column;
+  color: var(--color-text-primary);
+}
